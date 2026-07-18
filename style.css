@@ -1,0 +1,40 @@
+/* Reseteo básico para evitar márgenes por defecto en el navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 950px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #0033a0; /* Azul inspirado en la bandera */
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+}
+
+header h2 {
+    color: #666;
+    font-size: 1.1rem;
+    font-weight: normal;
+}
